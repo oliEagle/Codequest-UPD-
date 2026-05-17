@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-coding",
+      "description": "Abstract coding background with glowing lines",
+      "imageUrl": "https://picsum.photos/seed/quest1/1200/800",
+      "imageHint": "coding background"
+    },
+    {
+      "id": "java-logo",
+      "description": "Java language icon",
+      "imageUrl": "https://picsum.photos/seed/java/200/200",
+      "imageHint": "java logo"
+    },
+    {
+      "id": "python-logo",
+      "description": "Python language icon",
+      "imageUrl": "https://picsum.photos/seed/python/200/200",
+      "imageHint": "python logo"
+    },
+    {
+      "id": "csharp-logo",
+      "description": "C# language icon",
+      "imageUrl": "https://picsum.photos/seed/csharp/200/200",
+      "imageHint": "csharp logo"
+    }
+  ]
+}
